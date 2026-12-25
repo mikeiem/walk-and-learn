@@ -8,7 +8,7 @@ On iPhone, in Safari, tap **Share → Add to Home Screen** so it opens like a re
 ## What it does
 
 - **What's New:** recent episodes on world news, technology, science, quantum, nuclear and photonics.
-- **Cool Stories:** handpicked episodes on history, science, space and great structures.
+- **Cool Stories:** handpicked episodes on space, science, engineering, history and great structures.
 - **Walks of 20, 40 or 60 minutes.** Episodes play one after another, and it remembers where you stopped.
 - **Your taste counts.** Thumbs up or down changes what gets picked. Add a topic of your own.
 - **One thing I learned.** Save a note after each walk.
@@ -19,7 +19,7 @@ Shows were chosen because their notes and audio files showed no sign of commerci
 
 ## Made for you
 
-Two short episodes, *Notre-Dame* and *Photonics*, were written by Claude, an AI, and are read by a computer voice. Tap **Read it** for the text.
+Six short episodes, including *Notre-Dame*, *Photonics* and *Voyager's long-distance repair*, were written by Claude, an AI, and are read by a computer voice. Tap **Read it** for the text.
 
 ## Good to know
 
