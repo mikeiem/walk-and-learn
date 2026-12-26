@@ -9,8 +9,9 @@ On iPhone, in Safari, tap **Share → Add to Home Screen** so it opens like a re
 
 - **One list to scroll.** Each episode has a title and a line or two about it. Tap one to play it.
 - **Made for short walks.** Over 200 episodes run 16 minutes or less. Longer ones are at the bottom of each subject.
-- **Line up a longer walk.** Tap **+** on the ones you want, and they play in that order.
+- **Line up a longer walk.** Tap **+** on the ones you want, and they play in that order. Tap **Your walk** at the bottom to see your picks or remove one.
 - **Subjects:** News, TED, Space, Engineering, Science and History. News is looked up fresh each time.
+- **Pull down to refresh.** At the top of the list, pull down to get the latest version.
 - **It remembers** where you stopped and what you've heard.
 - **Notes.** Save something you learned.
 
