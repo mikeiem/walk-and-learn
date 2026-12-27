@@ -11,11 +11,11 @@ On iPhone, in Safari, tap **Share → Add to Home Screen** so it opens like a re
 - **It refills itself.** Finish an episode, or remove it with **Edit** or **Not for me**, and another takes its place from a pool of over 350. New ones are added every week.
 - **Made for short walks.** Most episodes run 16 minutes or less. A few longer ones are at the bottom of the list.
 - **Line up a longer walk.** Tap **+** on the ones you want, and they play in that order. Tap **Your walk** at the bottom to see your picks or remove one.
-- **Subjects:** News, TED, Space, Engineering, Science and History. News is looked up fresh each time.
+- **Subjects:** News, TED, Space, Engineering, Science and History. News is looked up fresh each time. The number beside each one is how many are waiting there, and they add up to All.
 - **Pull down to refresh.** At the top of the list, pull down to get the latest version.
 - **It remembers** where you stopped and what you've heard.
 - **My list.** Everything you listened to, with ratings from 1 to 10 and favorites. Sort by date or rating, or copy your ratings as text.
-- **Works offline.** Save episodes on the phone for a flight. Most of them can be saved. The app shows how much space they need first.
+- **Works offline.** Download episodes for a flight. Most of them can be downloaded. The app shows how much space they need first.
 - **Share.** Send a friend a link that opens the episode.
 - **Notes.** Save something you learned.
 
@@ -29,11 +29,11 @@ Episodes marked **AI voices** were made for this app. Claude, an AI, gathers the
 
 ## Good to know
 
-- Episodes you haven't saved need internet. They stream from each show's own servers and belong to their makers.
+- Episodes you haven't downloaded need internet. They stream from each show's own servers and belong to their makers.
 - TED Talks come from TED's own feeds, under a Creative Commons BY-NC-ND license. They are video files, so they use more data.
 - The latest episodes are looked up in Apple's podcast directory.
-- TED Talks, The Science Show, Rear Vision and some Gresham lectures can't be saved, because their servers don't allow it.
-- Your list, ratings, notes and saved episodes stay on your device.
+- TED Talks, The Science Show, Rear Vision and some Gresham lectures can't be downloaded, because their servers don't allow it.
+- Your list, ratings, notes and downloads stay on your device.
 
 ## Controls
 
