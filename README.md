@@ -22,6 +22,10 @@ On iPhone, in Safari, tap **Share → Add to Home Screen** so it opens like a re
 
 Shows were chosen because their notes and audio files showed no sign of commercials. That isn't a guarantee. If you hear one, tap the title at the bottom, then **Drop this show**.
 
+## AI voices
+
+Episodes marked **AI voices** were made for this app. Claude, an AI, gathers the facts, and Gemini Notebook's AI hosts talk about them. The words are checked, but small mistakes can remain.
+
 ## Good to know
 
 - Episodes you haven't saved need internet. They stream from each show's own servers and belong to their makers.
