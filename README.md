@@ -13,22 +13,22 @@ On iPhone, in Safari, tap **Share → Add to Home Screen** so it opens like a re
 - **Subjects:** News, TED, Space, Engineering, Science and History. News is looked up fresh each time.
 - **Pull down to refresh.** At the top of the list, pull down to get the latest version.
 - **It remembers** where you stopped and what you've heard.
+- **My list.** Everything you listened to, with ratings from 1 to 10 and favorites. Sort by date or rating.
+- **Works offline.** Save episodes on the phone for a flight. About 190 of them can be saved, at roughly 250 MB for three hours.
+- **Share.** Send a friend a link that opens the episode.
 - **Notes.** Save something you learned.
 
 ## Commercials
 
-Shows were chosen because their notes and audio files showed no sign of commercials. That isn't a guarantee. If you hear one, tap the title at the bottom, then **Heard a commercial**, and that show is dropped.
-
-## Made for you
-
-Six short episodes, including *Notre-Dame*, *Photonics* and *Voyager's distant repair*, were written by Claude, an AI, and are read by a computer voice. Tap the title at the bottom, then **Read it**, for the text.
+Shows were chosen because their notes and audio files showed no sign of commercials. That isn't a guarantee. If you hear one, tap the title at the bottom, then **Drop this show**.
 
 ## Good to know
 
-- It needs an internet connection. Episodes stream from each show's own servers and belong to their makers.
+- Episodes you haven't saved need internet. They stream from each show's own servers and belong to their makers.
 - TED Talks come from TED's own feeds, under a Creative Commons BY-NC-ND license. They are video files, so they use more data.
 - The latest episodes are looked up in Apple's podcast directory.
-- Your notes and choices stay in your browser.
+- TED Talks, The Science Show, Rear Vision and some Gresham lectures can't be saved, because their servers don't allow it.
+- Your list, ratings, notes and saved episodes stay on your device.
 
 ## Controls
 
