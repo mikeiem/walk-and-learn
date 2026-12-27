@@ -7,20 +7,21 @@ On iPhone, in Safari, tap **Share → Add to Home Screen** so it opens like a re
 
 ## What it does
 
-- **One list to scroll.** Each episode has a title and a line or two about it. Tap one to play it.
-- **Made for short walks.** Over 200 episodes run 16 minutes or less. Longer ones are at the bottom of each subject.
+- **A short list.** About 30 episodes at a time, each with a title and a line or two about it. Tap one to play it.
+- **It refills itself.** Finish an episode, or remove it with **Edit** or **Not for me**, and another takes its place from a pool of over 350. New ones are added every week.
+- **Made for short walks.** Most episodes run 16 minutes or less. A few longer ones are at the bottom of the list.
 - **Line up a longer walk.** Tap **+** on the ones you want, and they play in that order. Tap **Your walk** at the bottom to see your picks or remove one.
 - **Subjects:** News, TED, Space, Engineering, Science and History. News is looked up fresh each time.
 - **Pull down to refresh.** At the top of the list, pull down to get the latest version.
 - **It remembers** where you stopped and what you've heard.
-- **My list.** Everything you listened to, with ratings from 1 to 10 and favorites. Sort by date or rating.
-- **Works offline.** Save episodes on the phone for a flight. About 190 of them can be saved, at roughly 250 MB for three hours.
+- **My list.** Everything you listened to, with ratings from 1 to 10 and favorites. Sort by date or rating, or copy your ratings as text.
+- **Works offline.** Save episodes on the phone for a flight. Most of them can be saved. The app shows how much space they need first.
 - **Share.** Send a friend a link that opens the episode.
 - **Notes.** Save something you learned.
 
 ## Commercials
 
-Shows were chosen because their notes and audio files showed no sign of commercials. That isn't a guarantee. If you hear one, tap the title at the bottom, then **Drop this show**.
+Shows were chosen because their notes, the length of their audio files, and a check of one or more episodes' openings and endings showed no sign of commercials. That isn't a guarantee. If you hear one, tap the title at the bottom, then **Drop this show**.
 
 ## AI voices
 
